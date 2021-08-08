@@ -1,3 +1,8 @@
+* [Handshake](#Handshake-(Flow-Control))
+* [Timestamp](#timestamp-function)
+* [Settings storage](#Settings-storage)
+* [Bugs](#Bugs)
+
 ## Handshake (Flow Control)
 For flow control users can choose from
 - Software flow control via *XON/XOFF*
