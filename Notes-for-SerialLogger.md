@@ -1,5 +1,3 @@
-# Notes for SerialLogger
-
 ## Handshake (Flow Control)
 For flow control users can choose from
 - Software flow control via *XON/XOFF*
