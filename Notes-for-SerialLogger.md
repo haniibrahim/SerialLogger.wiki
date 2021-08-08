@@ -1,9 +1,11 @@
-* [Handshake](#Handshake-(Flow-Control))
+* [Handshake](#Handshake)
 * [Timestamp](#timestamp-function)
 * [Settings storage](#Settings-storage)
 * [Bugs](#Bugs)
 
-## Handshake (Flow Control)
+![](http://blog.hani-ibrahim.de/wp-content/uploads/SerialLogger-1.1.0.png "Screenshot")
+
+## Handshake
 For flow control users can choose from
 - Software flow control via *XON/XOFF*
 - Hardware flow control via *RTS/CTS*
