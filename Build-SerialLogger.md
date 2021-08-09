@@ -12,7 +12,7 @@ You do not need to build SerialLogger unless you need the latest features. Binar
 9. Click on "Properties"
 10. In the Project Properties dialogbox, click on "Libraries"
 11. Click on the "+"-Sign next to "Classpath" and choose "Add JAR/Folder"
-12. Choose one of the downloaded library JARs and repeat the procedure with the second one
+12. Choose one of the downloaded library JARs and repeat the procedure with the second one, delete old broken links if necessary. 
 13. Press OK
 14. Menu: "Run->Build Project (SerialLogger)" or press F11 (Compiled JAR is stored with libs in `dist/` directory)
 15. Menu: "Run->Run Project (SerialLogger)" or press F6
