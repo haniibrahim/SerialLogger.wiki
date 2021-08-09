@@ -2,8 +2,8 @@ You do not need to build SerialLogger unless you need the latest features. Binar
 
 # Build with Netbeans
 1. Download whole repository by clicking "[Code->Download ZIP](https://github.com/haniibrahim/SerialLogger/archive/refs/heads/master.zip)" for the latest code.
-2. Download library [jSerialComm](http://fazecast.github.io/jSerialComm/ "") library, version 2.1.0 or higher
-3. Download library [AppleJavaExtensions](http://www.java2s.com/Code/Jar/a/applejavaextensions.htm "") library for platforms other than macOS
+2. Download jar library [jSerialComm](http://fazecast.github.io/jSerialComm/ "") library, version 2.1.0 or higher
+3. Download jar library [AppleJavaExtensions](http://www.java2s.com/Code/Jar/a/applejavaextensions.htm "") library for platforms other than macOS
 4. Store both libs at a safe place
 5. Start Netbeans
 6. Menu: "File->Import Project->From ZIP"
